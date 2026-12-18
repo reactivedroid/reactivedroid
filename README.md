@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Ashwini Kumar
 
-### Engineering Leader · Organisation Builder · Global Expansion · AI-Native Engineering
+### Senior Director of Engineering @ HiLabs · Healthcare AI · Organisation Builder · AI-Native Engineering
 
 <a href="https://www.linkedin.com/in/reactivedroid/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://twitter.com/reactivedroid"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
@@ -16,12 +16,18 @@
 
 ---
 
-I build high-performing engineering organisations and global consumer products—from Bharat-scale platforms to new markets. Today, I lead Omio's Bengaluru Engineering Center, Asia expansion, and global Ferries engineering.
+I build high-performing engineering organisations and global consumer products—from Bharat-scale platforms to new markets. Today, I'm Senior Director of Engineering at **[HiLabs](https://www.hilabs.com/)**, solving complex data problems in healthcare with AI.
 
-## 🚀 What I'm Building at Omio
+## 🩺 What I'm Working On at HiLabs
 
-- **🌏 Asia Expansion** - Leading expansion in India, Southeast Asia, and Japan. The work connects product, commercial, operations, and technology to deliver coherent multimodal journeys.
-- **⛴️ Global Ferries** - Owning engineering across provider integrations, search, booking, ticketing, and reliability for a global Ferries business.
+- **🧬 Healthcare Data** - Turning fragmented, inconsistent healthcare data into something people can trust.
+- **🤖 Applied AI** - Applying AI where accuracy matters, with evaluation, human review, and guardrails built in.
+- **🏗️ Engineering Leadership** - Building teams with strong ownership, clear technical direction, and AI-native ways of working.
+
+## 🚀 Previously at Omio
+
+- **🌏 Asia Expansion** - Led expansion in India, Southeast Asia, and Japan. The work connects product, commercial, operations, and technology to deliver coherent multimodal journeys.
+- **⛴️ Global Ferries** - Owned engineering across provider integrations, search, booking, ticketing, and reliability for a global Ferries business.
 - **🏗️ Organisation Building** - Built and scaled Omio's Bengaluru Engineering Center, with hiring, career growth, and operating habits designed for durable teams.
 - **✨ Product Delivery** - Led launches including the [Japan Rail Pass](https://www.omio.com/trains/japan-rail-pass-ot5me), AI-powered [Japan Travel Planner](https://www.omio.com/app/travel-planner/japan), Delayed Booking, and the engineering blog.
 
@@ -29,9 +35,9 @@ I build high-performing engineering organisations and global consumer products�
 
 ## 🧭 Engineering Leadership & Strategy
 
-**Senior Engineering Manager at [Omio](https://www.omio.com/).** I turn market and product bets into technical strategy, align distributed stakeholders, and build the teams that deliver measurable outcomes.
+**Senior Director of Engineering at [HiLabs](https://www.hilabs.com/).** I turn product and business bets into technical strategy, align distributed stakeholders, and build the teams that deliver measurable outcomes.
 
-- **📈 Strategy & Direction** - I frame ambiguous goals as clear bets, explicit trade-offs, and technical roadmaps for systems serving millions of travelers.
+- **📈 Strategy & Direction** - I frame ambiguous goals as clear bets, explicit trade-offs, and technical roadmaps for systems used at scale.
 - **👥 People & Teams** - I develop engineering managers, senior engineers, and leadership bench strength while creating high-ownership teams that can make strong decisions independently.
 - **⚙️ Execution with Guardrails** - Strong specs, thoughtful review, observability, and safe rollback paths help teams ship quickly without trading away reliability.
 
@@ -52,12 +58,12 @@ I'm working on making my team genuinely AI-native. That means changing how we bu
 
 ## 👨‍💻 About Me
 
-Built and scaled products across travel, fintech, media, gaming, and healthcare. Before Omio, I built and led an engineering organisation at **[PayU Finance](https://payufin.in/)**, shipping lending products and modernising delivery across backend, web, and mobile.
+Built and scaled products across healthcare, travel, fintech, media, and gaming. Before HiLabs, I built Omio's Bengaluru Engineering Center and led its Asia expansion. Before that, I built and led an engineering organisation at **[PayU Finance](https://payufin.in/)**, shipping lending products and modernising delivery across backend, web, and mobile.
 
 - 🏅 [Google Developer Expert in Firebase](https://developers.google.com/community/experts/directory?text=Ashwini%20Kumar)
 - 🎓 Mentor at [Scaler](https://www.scaler.com/)
 - 🚀 Mentor for Google Play Accelerator for Startups in India
-- 🏛️ [NIT Tiruchirappalli](https://www.nitt.edu/) alumnus, with stints at **Hotstar, MPL, PayU Finance, InCred, 1mg, Trimble and Oracle**.
+- 🏛️ [NIT Tiruchirappalli](https://www.nitt.edu/) alumnus, with stints at **Omio, PayU Finance, MPL, InCred, Hotstar, 1mg, Trimble and Oracle**.
 - 🎲 Off the clock: board games (Monopoly, Game of Life) and keeping up with emerging tech.
 
 > Happy to connect — drop me a message anytime.
@@ -90,7 +96,7 @@ Built and scaled products across travel, fintech, media, gaming, and healthcare.
 
 ## 🌐 Products I've Worked On
 
-[Omio](https://www.omio.com/) · [LazyPay](https://play.google.com/store/apps/details?id=com.citrus.citruspay) · [Hotstar](https://play.google.com/store/apps/details?id=in.startv.hotstar) · [MPL](https://www.mpl.live/) · [Tata 1mg](https://play.google.com/store/apps/details?id=com.aranoah.healthkart.plus) · [InCred](https://play.google.com/store/apps/details?id=com.incred.customer) · [PaySense](https://play.google.com/store/apps/details?id=com.gopaysense.android.boost)
+[HiLabs](https://www.hilabs.com/) · [Omio](https://www.omio.com/) · [LazyPay](https://play.google.com/store/apps/details?id=com.citrus.citruspay) · [Hotstar](https://play.google.com/store/apps/details?id=in.startv.hotstar) · [MPL](https://www.mpl.live/) · [Tata 1mg](https://play.google.com/store/apps/details?id=com.aranoah.healthkart.plus) · [InCred](https://play.google.com/store/apps/details?id=com.incred.customer) · [PaySense](https://play.google.com/store/apps/details?id=com.gopaysense.android.boost)
 
 ---
 

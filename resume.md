@@ -2,7 +2,7 @@
 layout: single
 permalink: /resume/
 title: "Résumé"
-description: "Résumé of Ashwini Kumar, engineering leader focused on global expansion, travel systems, and AI-native teams."
+description: "Résumé of Ashwini Kumar, Senior Director of Engineering at HiLabs, solving complex healthcare data problems with AI."
 author_profile: false
 classes: wide no-masthead resume-page
 ---
@@ -24,14 +24,14 @@ classes: wide no-masthead resume-page
     </div>
   </div>
   <div class="resume-hero__main">
-    <h1>Engineering leader building high-leverage teams, global products, and AI-native delivery systems.</h1>
-    <p class="resume-hero__summary">I lead Omio’s Bengaluru Engineering Center, Asia expansion, and global Ferries engineering. Across travel, fintech, media, gaming, and healthcare, I have built teams and platforms used at meaningful scale.</p>
+    <h1>Engineering leader solving complex healthcare data problems with AI.</h1>
+    <p class="resume-hero__summary">I’m Senior Director of Engineering at HiLabs. Previously, I built Omio’s Bengaluru Engineering Center and led its Asia expansion and global Ferries engineering. Across healthcare, travel, fintech, media, and gaming, I have built teams and platforms used at meaningful scale.</p>
   </div>
   <div class="resume-hero__meta">
-    <p><strong>Current role</strong><span>Senior Engineering Manager, Omio</span></p>
-    <p><strong>Focus</strong><span>Global expansion, engineering leadership, AI-native delivery</span></p>
+    <p><strong>Current role</strong><span>Senior Director of Engineering, HiLabs</span></p>
+    <p><strong>Focus</strong><span>Healthcare data, applied AI, engineering leadership</span></p>
     <p><strong>Location</strong><span>Bengaluru</span></p>
-    <p><strong>Impact</strong><span>Engineering leadership · Asia expansion · Global travel systems</span></p>
+    <p><strong>Impact</strong><span>Engineering leadership · Healthcare AI · Global expansion</span></p>
   </div>
 </div>
 
@@ -41,8 +41,8 @@ classes: wide no-masthead resume-page
   <article class="resume-panel">
     <h3>Current Scope</h3>
     <ul>
-      <li>Leading Asia expansion from market needs to reliable multimodal journeys.</li>
-      <li>Owning global Ferries engineering end to end.</li>
+      <li>Leading engineering at HiLabs to solve complex healthcare data problems with AI.</li>
+      <li>Building systems that make fragmented healthcare data reliable.</li>
       <li>Building AI-native delivery practices grounded in engineering judgment.</li>
     </ul>
   </article>
@@ -68,13 +68,21 @@ classes: wide no-masthead resume-page
 ## Experience
 
 <div class="resume-entry" markdown="1">
+### Senior Director of Engineering, [HiLabs](https://www.hilabs.com/)
+**Bengaluru** · *Dec 2026 - Present*
+
+- Lead engineering at HiLabs, solving complex data problems in healthcare with AI.
+- Building engineering teams and AI-native delivery practices for high-stakes healthcare data.
+</div>
+
+<div class="resume-entry" markdown="1">
 ### Senior Engineering Manager, [Omio](https://www.omio.com/)
-**Bengaluru** · *Jan 2025 - Present*
+**Bengaluru** · *Jan 2025 - Dec 2026*
 
 - Built and scaled Omio’s Bengaluru Engineering Center, with hiring, career growth, and operating habits designed for durable teams.
 - Led Asia expansion, delivering multimodal journeys in India, Southeast Asia, and Japan.
 - Launched the AI-powered Japan Travel Planner, Japan Rail Pass, Delayed Booking, and the engineering blog while aligning distributed product, commercial, operations, and technology teams.
-- Own the global Ferries charter across its engineering surface.
+- Owned the global Ferries charter across its engineering surface.
 - Established AI-native delivery practices to make engineering work more effective and repeatable.
 - Led systems that support Asia travel journeys.
 </div>
