@@ -8,7 +8,7 @@ minimal_mistakes_skin: "dark"   # air, aqua, contrast, dark, dirt, neon, mint, p
 locale: "en-US"
 title: "Ashwini Kumar"
 title_separator: "|"
-subtitle: "Travel systems · AI-native teams"
+subtitle: "Healthcare AI · Engineering leadership"
 name: "Ashwini Kumar"
 description: ""
 url: "https://www.reactivedroid.com"
@@ -47,7 +47,7 @@ plugins:
 author:
   name: "Ashwini Kumar"
   avatar: "https://github.com/reactivedroid.png"
-  bio: "Engineering leader @ Omio · Building global travel systems, Asia expansion, and AI-native teams."
+  bio: "Senior Director of Engineering @ HiLabs · Solving complex healthcare data problems with AI."
   location: "India"
   links:
     - label: "Website"

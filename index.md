@@ -2,7 +2,7 @@
 layout: single
 permalink: /
 title: ""
-description: "Engineering leader at Omio, building global travel systems, Asia expansion, and AI-native delivery models."
+description: "Senior Director of Engineering at HiLabs, solving complex healthcare data problems with AI."
 author_profile: false
 classes: wide no-masthead landing-page
 ---
@@ -25,44 +25,44 @@ classes: wide no-masthead landing-page
   </div>
 
   <div class="landing-hero__content">
-    <h1>Building global travel systems with teams that scale.</h1>
-    <p class="landing-hero__summary">I lead Omio’s Bengaluru Engineering Center, Asia expansion, and global Ferries engineering—helping teams move faster with strong systems, sharper decisions, and AI-native delivery.</p>
+    <h1>Solving complex healthcare data problems with AI.</h1>
+    <p class="landing-hero__summary">I’m Senior Director of Engineering at HiLabs, where I lead teams applying AI to the messy, high-stakes data problems at the heart of healthcare. Before this, I built Omio’s Bengaluru Engineering Center and led its Asia expansion and global Ferries engineering.</p>
   </div>
 </section>
 
 <div class="portfolio-shell" markdown="1">
 
 <div class="profile-intro" markdown="1">
-I build engineering organisations and consumer products that can take on real scale: new markets, complex partner ecosystems, and systems customers trust when the journey matters. My work spans travel, fintech, media, gaming, and healthcare—from Bharat-scale platforms to global expansion.
+I build engineering organisations and consumer products that can take on real scale: new markets, complex partner ecosystems, and systems customers trust when the journey matters. My work spans healthcare, travel, fintech, media, and gaming—from Bharat-scale platforms to global expansion, and now to AI for healthcare data.
 
 <div class="signal-pills" markdown="0">
+  <span class="signal-pill">Senior Director of Engineering, HiLabs</span>
+  <span class="signal-pill">AI for healthcare data</span>
   <span class="signal-pill">Building teams in Bengaluru</span>
-  <span class="signal-pill">Asia expansion</span>
-  <span class="signal-pill">Multimodal travel across Asia</span>
-  <span class="signal-pill">Global Ferries engineering</span>
-  <span class="signal-pill">Omio · PayU · Hotstar · MPL</span>
+  <span class="signal-pill">Asia expansion at Omio</span>
+  <span class="signal-pill">HiLabs · Omio · PayU · Hotstar · MPL</span>
   <span class="signal-pill">Google Developer Expert in Firebase</span>
   <span class="signal-pill">CKA + CKAD</span>
 </div>
 </div>
 
-## 🌏 Current Scope
+## 🩺 Current Scope at HiLabs
 
 <div class="story-grid" markdown="0">
   <article class="story-card">
-    <p class="story-card__eyebrow">Asia Expansion</p>
-    <h3>Leading Asia expansion without turning every local requirement into a one-off decision.</h3>
-    <p>Across India, Southeast Asia, and Japan, I align product, commercial, operations, and technology around journeys that remain coherent as the market footprint grows.</p>
+    <p class="story-card__eyebrow">Healthcare Data</p>
+    <h3>Turning fragmented healthcare data into something people can trust.</h3>
+    <p>Healthcare data is scattered across systems, inconsistent, and costly when it is wrong. I focus on the systems that clean, connect, and make sense of it at scale.</p>
   </article>
   <article class="story-card">
-    <p class="story-card__eyebrow">Global Ferries</p>
-    <h3>Scaling the systems behind a global Ferries business.</h3>
-    <p>I own the provider integrations, search, booking, ticketing, and reliability work that make complex travel journeys dependable.</p>
+    <p class="story-card__eyebrow">Applied AI</p>
+    <h3>Applying AI where accuracy matters more than novelty.</h3>
+    <p>In healthcare, AI is only as useful as its outputs are reliable. I care about evaluation, human review, and guardrails as much as the models themselves.</p>
   </article>
   <article class="story-card">
-    <p class="story-card__eyebrow">AI-Native Delivery</p>
-    <h3>Making AI-native delivery useful in the messy parts of engineering.</h3>
-    <p>With automation and agentic workflows, I focus on removing drag from provider integrations—without outsourcing judgment.</p>
+    <p class="story-card__eyebrow">Engineering Leadership</p>
+    <h3>Building an engineering organisation for hard problems.</h3>
+    <p>I build teams with strong ownership, clear technical direction, and AI-native ways of working—without outsourcing judgment.</p>
   </article>
 </div>
 
@@ -88,8 +88,8 @@ I build engineering organisations and consumer products that can take on real sc
 <div class="highlight-list" markdown="0">
   <article class="highlight-item">
     <p class="highlight-item__meta">Omio</p>
-    <h3>Building an engineering organisation for Asia expansion</h3>
-    <p>Built the Bengaluru Engineering Center and led launches including the AI-powered Japan Travel Planner, Japan Rail Pass, and Delayed Booking.</p>
+    <h3>Built an engineering organisation for Asia expansion</h3>
+    <p>Built the Bengaluru Engineering Center, led Asia expansion and global Ferries engineering, and launched the AI-powered Japan Travel Planner, Japan Rail Pass, and Delayed Booking.</p>
   </article>
   <article class="highlight-item">
     <p class="highlight-item__meta">PayU Finance</p>
